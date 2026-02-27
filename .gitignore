@@ -1,0 +1,10 @@
+build/
+*.iml
+.gradle/
+.idea/
+loca.properties
+*.apk
+*.keystore
+*.log
+*.tmp
+.DS_Store
